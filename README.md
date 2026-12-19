@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="175" align="center" valign="middle">
-      <img src="./assets/hutao.jpg" width="160" alt="jhon1466" />
+      <img src="./assets/hutao-framed.png" width="168" alt="jhon1466" />
     </td>
     <td valign="middle">
       <h2>jhon1466</h2>
@@ -29,7 +29,7 @@
   </picture>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
 <h3 align="center">Private Servers & Emulators</h3>
 
@@ -57,7 +57,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
 <h3 align="center">Stack & Stats</h3>
 
@@ -75,5 +75,5 @@
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara.gif" width="320" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara-framed.gif" width="340" alt="Chocola & Vanilla" />
 </p>
