@@ -6,8 +6,8 @@
 
 <table>
   <tr>
-    <td width="175" align="center" valign="middle">
-      <img src="./assets/hutao-framed.png" width="168" alt="jhon1466" />
+    <td width="155" align="center" valign="middle">
+      <img src="./assets/hutao-framed.png" width="145" alt="jhon1466" />
     </td>
     <td valign="middle">
       <h2>jhon1466</h2>
@@ -41,25 +41,25 @@
 
 <p align="center">
   <a href="https://github.com/jhon1466/glupy-ps">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=glupy-ps&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=glupy-ps&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
   <a href="https://github.com/jhon1466/Phantom">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Phantom&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Phantom&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
   <a href="https://github.com/jhon1466/GRIFFIN">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=GRIFFIN&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=GRIFFIN&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
   <a href="https://github.com/jhon1466/Schale">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Schale&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Schale&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
   <a href="https://github.com/jhon1466/UmaServer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=UmaServer&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=UmaServer&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
   <a href="https://github.com/jhon1466/Kryuger">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Kryuger&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Kryuger&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
   <a href="https://github.com/jhon1466/Trimurti">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Trimurti&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Trimurti&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
 </p>
 
@@ -74,14 +74,14 @@
 <br />
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhon1466&layout=compact&bg_color=0d1117&title_color=e63946&text_color=cbd5e1&border_color=262b36&border_radius=10" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=jhon1466&background=0d1117&ring=e63946&fire=e63946&currStreakLabel=f8fafc&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&border=262b36&border_radius=10" />
+  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhon1466&layout=compact&bg_color=0d1117&title_color=e63946&text_color=cbd5e1&border_color=262b36&border_radius=10" />
+  <img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=jhon1466&background=0d1117&ring=e63946&fire=e63946&currStreakLabel=f8fafc&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&border=262b36&border_radius=10" />
 </p>
 
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara-framed.gif" width="340" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara-framed.gif" width="320" alt="Chocola & Vanilla" />
 </p>
 
 <p align="center"><img src="./assets/border-bottom.svg" width="100%" /></p>
