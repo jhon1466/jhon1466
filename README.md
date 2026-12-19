@@ -1,12 +1,13 @@
 <p align="center"><img src="./assets/border-top.svg" width="100%" /></p>
 
+<p align="center"><img src="./assets/hero-waves.svg" width="100%" alt="jhon1466" /></p>
+
 <table>
   <tr>
     <td width="155" align="center" valign="middle">
       <img src="./assets/hutao-framed.png" width="145" alt="jhon1466" />
     </td>
     <td valign="middle">
-      <h2>jhon1466</h2>
       <p><b>Private Server Developer · Reverse Engineering · Game Emulation</b></p>
       <p>Building offline &amp; private servers, protocol reconstructions, and desktop GM Tools in <code>.NET 8</code>, <code>Rust</code>, <code>Tauri</code>, and <code>TypeScript</code>.</p>
       <p>
@@ -31,9 +32,7 @@
   </picture>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-
-<h3 align="center">Private Servers &amp; Emulators</h3>
+<p align="center"><img src="./assets/header-repos.svg" width="100%" alt="Private Servers & Emulators" /></p>
 
 <p align="center">
   <a href="https://github.com/jhon1466/glupy-ps">
@@ -59,9 +58,7 @@
   </a>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
-
-<h3 align="center">Stack &amp; Stats</h3>
+<p align="center"><img src="./assets/header-stats.svg" width="100%" alt="Stack & Stats" /></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,rust,ts,py,astro,solidjs,tailwind,sqlite,git&theme=dark" />
