@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" fill="none">
-  <path d="M 8 34 L 8 8 L 892 8 L 892 34" stroke="#262b36" stroke-width="2" fill="none"/>
-  <path d="M 14 34 L 14 14 L 886 14 L 886 34" stroke="#e63946" stroke-width="1.2" stroke-opacity="0.75" fill="none"/>
-  <polygon points="8,8 22,8 8,22" fill="#e63946"/>
-  <polygon points="892,8 878,8 892,22" fill="#e63946"/>
-  <polygon points="450,3 456,11 450,19 444,11" fill="#e63946"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 32" fill="none">
+  <path d="M 4 30 L 4 6 L 796 6 L 796 30" stroke="#262b36" stroke-width="2" fill="none"/>
+  <path d="M 10 30 L 10 12 L 790 12 L 790 30" stroke="#e63946" stroke-width="1.2" stroke-opacity="0.75" fill="none"/>
+  <polygon points="4,6 18,6 4,20" fill="#e63946"/>
+  <polygon points="796,6 782,6 796,20" fill="#e63946"/>
+  <polygon points="400,2 406,10 400,18 394,10" fill="#e63946"/>
 </svg>

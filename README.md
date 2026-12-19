@@ -1,7 +1,3 @@
-<table>
-<tr>
-<td>
-
 <p align="center"><img src="./assets/border-top.svg" width="100%" /></p>
 
 <table>
@@ -81,11 +77,7 @@
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara-framed.gif" width="320" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara-framed.gif" width="300" alt="Chocola & Vanilla" />
 </p>
 
 <p align="center"><img src="./assets/border-bottom.svg" width="100%" /></p>
-
-</td>
-</tr>
-</table>
