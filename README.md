@@ -74,9 +74,11 @@
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara-framed.gif" height="240" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara-framed.gif" height="216" alt="Chocola & Vanilla" />
   &nbsp;&nbsp;
-  <img src="./assets/clip-framed.gif" height="240" alt="Clip" />
+  <img src="./assets/clip-framed.gif" height="216" alt="Clip" />
+  &nbsp;&nbsp;
+  <img src="./assets/firefly-framed.gif" height="216" alt="Firefly" />
 </p>
 
 <p align="center"><img src="./assets/border-bottom.svg" width="100%" /></p>
