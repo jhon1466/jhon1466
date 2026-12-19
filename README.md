@@ -77,7 +77,9 @@
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara-framed.gif" width="300" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara-framed.gif" height="240" alt="Chocola & Vanilla" />
+  &nbsp;&nbsp;
+  <img src="./assets/clip-framed.gif" height="240" alt="Clip" />
 </p>
 
 <p align="center"><img src="./assets/border-bottom.svg" width="100%" /></p>
