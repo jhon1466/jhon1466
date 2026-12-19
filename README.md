@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="155" align="center" valign="middle">
-      <img src="./assets/hutao-framed.png" width="145" alt="jhon1466" />
+      <img src="./assets/hutao-bloom.svg" width="150" alt="jhon1466" />
     </td>
     <td valign="middle">
       <p><b>Private Server Developer · Reverse Engineering · Game Emulation</b></p>
