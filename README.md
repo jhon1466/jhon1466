@@ -1,16 +1,24 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&color=0:0d1117,65:261018,100:e63946&height=180&section=header&text=jhon1466&fontSize=64&fontColor=f8fafc&fontAlignY=44&desc=Private%20Servers%20%C2%B7%20Reverse%20Engineering%20%C2%B7%20Game%20Emulation&descAlignY=70&descSize=15&descColor=cbd5e1" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://discord.com/invite/sfPVdxpv98">
-    <img src="https://img.shields.io/badge/Griffin_Server-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Griffin Server Discord" />
-  </a>
-  <a href="https://ko-fi.com/jhon1466">
-    <img src="https://img.shields.io/badge/Buy_jhon_a_Coffee-Ko--fi-e63946?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy jhon a Coffee on Ko-fi" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=jhon1466&label=VIEWS&color=1e2430&style=for-the-badge" alt="Profile Views" />
-</p>
+<table>
+  <tr>
+    <td width="175" align="center" valign="middle">
+      <img src="./assets/hutao.jpg" width="160" alt="jhon1466" />
+    </td>
+    <td valign="middle">
+      <h2>jhon1466</h2>
+      <p><b>Private Server Developer · Reverse Engineering · Game Emulation</b></p>
+      <p>Building offline &amp; private servers, protocol reconstructions, and desktop GM Tools in <code>.NET 8</code>, <code>Rust</code>, <code>Tauri</code>, and <code>TypeScript</code>.</p>
+      <p>
+        <a href="https://discord.com/invite/sfPVdxpv98">
+          <img src="https://img.shields.io/badge/Griffin_Server-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Griffin Server Discord" />
+        </a>
+        <a href="https://ko-fi.com/jhon1466">
+          <img src="https://img.shields.io/badge/Buy_jhon_a_Coffee-Ko--fi-e63946?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Buy jhon a Coffee on Ko-fi" />
+        </a>
+        <img src="https://komarev.com/ghpvc/?username=jhon1466&label=VIEWS&color=1e2430&style=for-the-badge" alt="Profile Views" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -62,4 +70,10 @@
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhon1466&layout=compact&bg_color=0d1117&title_color=e63946&text_color=cbd5e1&border_color=262b36&border_radius=10" />
   <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=jhon1466&background=0d1117&ring=e63946&fire=e63946&currStreakLabel=f8fafc&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&border=262b36&border_radius=10" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/nekopara.jpg" width="320" alt="Chocola & Vanilla" />
 </p>
