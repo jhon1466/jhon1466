@@ -75,5 +75,5 @@
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara.jpg" width="320" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara.gif" width="320" alt="Chocola & Vanilla" />
 </p>
