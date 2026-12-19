@@ -11,9 +11,25 @@
       <stop offset="100%" stop-color="#e63946" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="798" height="218" rx="14"/>
+      <rect x="2" y="2" width="796" height="216" rx="14"/>
     </clipPath>
+    <filter id="borderBloom" x="-5%" y="-15%" width="110%" height="130%">
+      <feGaussianBlur stdDeviation="3.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <style>
+      .orbit-bloom {
+        stroke-dasharray: 220 1790;
+        stroke-dashoffset: 2010;
+        animation: orbitBorder 5.5s linear infinite;
+      }
+      @keyframes orbitBorder {
+        from { stroke-dashoffset: 2010; }
+        to { stroke-dashoffset: 0; }
+      }
       .p1 {
         animation: waveUp 3.6s ease-in-out infinite;
       }
@@ -75,7 +91,9 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="798" height="218" rx="14" fill="#0d1117" stroke="#262b36" stroke-width="1.5"/>
+  <rect x="2" y="2" width="796" height="216" rx="14" fill="#0d1117" stroke="#262b36" stroke-width="1.5"/>
+  <rect x="2" y="2" width="796" height="216" rx="14" fill="none" stroke="#e63946" stroke-width="3.2" stroke-linecap="round" filter="url(#borderBloom)" class="orbit-bloom"/>
+  <rect x="2" y="2" width="796" height="216" rx="14" fill="none" stroke="#ffd6da" stroke-width="1.2" stroke-linecap="round" class="orbit-bloom"/>
   <g clip-path="url(#cardClip)">
     <rect x="0" y="0" width="800" height="220" fill="url(#glow)"/>
     <g class="fade-waves">

@@ -1,7 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 32" fill="none">
+  <defs>
+    <filter id="bloom" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .beam {
+        stroke-dasharray: 150 850;
+        stroke-dashoffset: 1000;
+        animation: travel 4.2s linear infinite;
+      }
+      @keyframes travel {
+        from { stroke-dashoffset: 1000; }
+        to { stroke-dashoffset: 0; }
+      }
+      .diamond-glow {
+        animation: dPulse 2.4s ease-in-out infinite;
+      }
+      @keyframes dPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </defs>
   <path d="M 4 30 L 4 6 L 796 6 L 796 30" stroke="#262b36" stroke-width="2" fill="none"/>
-  <path d="M 10 30 L 10 12 L 790 12 L 790 30" stroke="#e63946" stroke-width="1.2" stroke-opacity="0.75" fill="none"/>
+  <path d="M 10 30 L 10 12 L 790 12 L 790 30" stroke="#e63946" stroke-width="1.2" stroke-opacity="0.45" fill="none"/>
+  <path d="M 10 30 L 10 12 L 790 12 L 790 30" stroke="#ff4d5a" stroke-width="3" stroke-linecap="round" filter="url(#bloom)" class="beam" fill="none"/>
+  <path d="M 10 30 L 10 12 L 790 12 L 790 30" stroke="#ffd6da" stroke-width="1.2" stroke-linecap="round" class="beam" fill="none"/>
   <polygon points="4,6 18,6 4,20" fill="#e63946"/>
   <polygon points="796,6 782,6 796,20" fill="#e63946"/>
-  <polygon points="400,2 406,10 400,18 394,10" fill="#e63946"/>
+  <polygon points="400,2 406,10 400,18 394,10" fill="#e63946" filter="url(#bloom)" class="diamond-glow"/>
 </svg>
