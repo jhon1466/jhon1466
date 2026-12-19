@@ -74,11 +74,11 @@
 <br />
 
 <p align="center">
-  <img src="./assets/nekopara-bloom.gif" height="220" alt="Chocola & Vanilla" />
+  <img src="./assets/nekopara-bloom.svg" height="216" alt="Chocola & Vanilla" />
   &nbsp;&nbsp;
-  <img src="./assets/clip-bloom.gif" height="220" alt="Clip" />
+  <img src="./assets/clip-bloom.svg" height="216" alt="Clip" />
   &nbsp;&nbsp;
-  <img src="./assets/firefly-bloom.gif" height="220" alt="Firefly" />
+  <img src="./assets/firefly-bloom.svg" height="216" alt="Firefly" />
 </p>
 
 <p align="center"><img src="./assets/border-bottom.svg" width="100%" /></p>
