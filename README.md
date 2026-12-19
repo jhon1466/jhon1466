@@ -1,4 +1,10 @@
 <table>
+<tr>
+<td>
+
+<p align="center"><img src="./assets/border-top.svg" width="100%" /></p>
+
+<table>
   <tr>
     <td width="175" align="center" valign="middle">
       <img src="./assets/hutao-framed.png" width="168" alt="jhon1466" />
@@ -31,7 +37,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<h3 align="center">Private Servers & Emulators</h3>
+<h3 align="center">Private Servers &amp; Emulators</h3>
 
 <p align="center">
   <a href="https://github.com/jhon1466/glupy-ps">
@@ -59,7 +65,7 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<h3 align="center">Stack & Stats</h3>
+<h3 align="center">Stack &amp; Stats</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,rust,ts,py,astro,solidjs,tailwind,sqlite,git&theme=dark" />
@@ -77,3 +83,9 @@
 <p align="center">
   <img src="./assets/nekopara-framed.gif" width="340" alt="Chocola & Vanilla" />
 </p>
+
+<p align="center"><img src="./assets/border-bottom.svg" width="100%" /></p>
+
+</td>
+</tr>
+</table>
