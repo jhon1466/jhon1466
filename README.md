@@ -36,28 +36,28 @@
 
 <p align="center">
   <a href="https://github.com/jhon1466/glupy-ps">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=glupy-ps&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/glupy-ps.svg" alt="glupy-ps" />
   </a>
   <a href="https://github.com/jhon1466/Phantom">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Phantom&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/Phantom.svg" alt="Phantom" />
   </a>
   <a href="https://github.com/jhon1466/GRIFFIN">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=GRIFFIN&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/GRIFFIN.svg" alt="GRIFFIN" />
   </a>
   <a href="https://github.com/jhon1466/Schale">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Schale&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/Schale.svg" alt="Schale" />
   </a>
   <a href="https://github.com/jhon1466/UmaServer">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=UmaServer&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/UmaServer.svg" alt="UmaServer" />
   </a>
   <a href="https://github.com/jhon1466/Kryuger">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Kryuger&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/Kryuger.svg" alt="Kryuger" />
   </a>
   <a href="https://github.com/jhon1466/Trimurti">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Trimurti&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/Trimurti.svg" alt="Trimurti" />
   </a>
   <a href="https://github.com/jhon1466/Meru">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Meru&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+    <img width="48%" src="https://raw.githubusercontent.com/jhon1466/jhon1466/output/cards/Meru.svg" alt="Meru" />
   </a>
 </p>
 
