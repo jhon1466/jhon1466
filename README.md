@@ -56,6 +56,9 @@
   <a href="https://github.com/jhon1466/Trimurti">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Trimurti&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
   </a>
+  <a href="https://github.com/jhon1466/Meru">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jhon1466&repo=Meru&bg_color=0d1117&title_color=f8fafc&icon_color=e63946&text_color=94a3b8&border_color=262b36&border_radius=10" />
+  </a>
 </p>
 
 <p align="center"><img src="./assets/header-stats.svg" width="100%" alt="Stack & Stats" /></p>
