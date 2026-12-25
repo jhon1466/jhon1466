@@ -21,6 +21,16 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake-crimson.svg?color_snake=#e63946&color_dots=#161b22,#4a1520,#801b2c,#b82238,#e63946
 
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+
+      - name: Draw repository cards
+        working-directory: repo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/cards.py && sudo cp -r dist/cards ../dist/
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
